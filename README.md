@@ -1,5 +1,7 @@
 <div align="center">
 
+I forked this repo just in case if it gets taken down. im not the owner, the owner of this repo is: JEETJM, go and see [the original repo](https://github.com/JEETJM/Drive-Mad-Game)
+
 # 🚗💨 DRIVE MAD
 
 ### 🏁 RACE • BALANCE • SURVIVE • FINISH
